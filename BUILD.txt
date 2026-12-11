@@ -1,0 +1,7 @@
+Сборка APK:
+1. Откройте папку проекта в Android Studio (Hedgehog или новее).
+2. Дождитесь синхронизации Gradle.
+3. Build > Build Bundle(s) / APK(s) > Build APK(s).
+APK будет в app/build/outputs/apk/debug/app-debug.apk.
+
+Сохранён исходный ScheduleWidget.java и ресурсы виджета. Добавлено launcher-приложение с просмотром расписания и навигацией по дням. Общие настройки выбранного дня используются приложением и виджетом.
